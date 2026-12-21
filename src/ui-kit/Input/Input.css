@@ -1,0 +1,22 @@
+.ui-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.ui-input-label {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+.ui-input {
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 14px;
+  outline: none;
+}
+.ui-input:focus {
+  border-color: var(--accent-color);
+}

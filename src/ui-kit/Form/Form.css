@@ -1,0 +1,7 @@
+.ui-form {
+  max-width: 400px;
+  padding: 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background-color: var(--bg-secondary);
+}
